@@ -73,7 +73,8 @@ TC-020 | 同时处理预警与数据导出 | 两项均完成 | 多任务处理
 
 <!--StartFragment--><h2 data-start="1965" data-end="1978">2️⃣ 测试报告</h2>
 <h3 data-start="1980" data-end="1996">2.1 测试执行情况</h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+
+<!--StartFragment--><html><head></head><body>
 用例编号 | 是否执行 | 执行结果 | 备注
 -- | -- | -- | --
 TC-001 | ✔ | 通过 | 无异常
@@ -96,7 +97,7 @@ TC-018 | ✔ | 通过 | 截断保存
 TC-019 | ✔ | 失败 | 时区转换不正确
 TC-020 | ✔ | 通过 | 多任务成功完成
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
 
 
 <!--StartFragment--><h3 data-start="2703" data-end="2717">2.2 缺陷报告</h3>
