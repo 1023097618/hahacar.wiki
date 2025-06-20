@@ -111,7 +111,8 @@ BUG-005 | TC-006 | 偶现数据截断 | 中
 </div></div><!--EndFragment-->
 
 <!--StartFragment--><h3 data-start="3238" data-end="3254">2.3 缺陷修复情况</h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+<!--EndFragment-->
+<!--StartFragment--><html><head></head><body>
 缺陷ID | 修复描述 | 修复人 | 修复时间 | 确认人
 -- | -- | -- | -- | --
 BUG-001 | 增加RTSP格式正则校验 | 黄雨馨 | 2025-03-05 | 王恩宇
@@ -120,7 +121,8 @@ BUG-003 | 更新雾天图像增强算法 | 黄雨馨 | 2025-03-07 | 王恩宇
 BUG-004 | 修复内存回收机制 | 黄雨馨 | 2025-03-08 | 王恩宇
 BUG-005 | 优化数据导出分页处理 | 黄雨馨 | 2025-03-05 | 王恩宇
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
+
 
 <hr>
 <h3>2.4 总结</h3>
