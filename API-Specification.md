@@ -45,8 +45,7 @@
 </body></html><!--EndFragment-->
 <!--StartFragment--><h3 data-start="825" data-end="841">1.3 测试用例清单</h3>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-<html>
-<body>
+
 <!--StartFragment--><html><head></head><body>
 用例编号 | 用例描述 | 预期结果 | 覆盖需求
 -- | -- | -- | --
@@ -71,8 +70,7 @@ TC-019 | 跨时区数据时间显示 | 自动转换为本地时区 | 国际化�
 TC-020 | 同时处理预警与数据导出 | 两项均完成 | 多任务处理
 
 </body></html><!--EndFragment-->
-</body>
-</html>
+
 
 <hr>
 <h3>2.4 总结</h3>
