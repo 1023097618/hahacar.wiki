@@ -99,20 +99,24 @@ TC-020 | ✔ | 通过 | 多任务成功完成
 </div></div><!--EndFragment-->
 
 <!--StartFragment--><h3 data-start="2703" data-end="2717">2.2 缺陷报告</h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-缺陷ID | 关联用例 | 实际结果 | 严重程度
--- | -- | -- | --
-BUG-001 | TC-002 | 未校验RTSP地址合法性 | 高
-BUG-002 | TC-005 | 高并发下处理超时 | 中
-BUG-003 | TC-007 | 雾天识别率不足 | 高
-BUG-004 | TC-009 | 内存缓慢增长 | 低
-BUG-005 | TC-006 | 偶现数据截断 | 中
+<!--EndFragment--><html>
+<body>
+<!--StartFragment--><html><head></head><body>
+模块 | 缺陷数 | 高 | 中 | 低
+-- | -- | -- | -- | --
+摄像头管理 | 3 | 1 | 2 | 0
+预警系统 | 2 | 1 | 1 | 0
+数据导出 | 1 | 0 | 1 | 0
+图像识别 | 1 | 1 | 0 | 0
+系统资源 | 1 | 0 | 0 | 1
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 <!--StartFragment--><h3 data-start="3238" data-end="3254">2.3 缺陷修复情况</h3>
 <!--EndFragment-->
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment-->
 缺陷ID | 修复描述 | 修复人 | 修复时间 | 确认人
 -- | -- | -- | -- | --
 BUG-001 | 增加RTSP格式正则校验 | 黄雨馨 | 2025-03-05 | 王恩宇
@@ -121,7 +125,7 @@ BUG-003 | 更新雾天图像增强算法 | 黄雨馨 | 2025-03-07 | 王恩宇
 BUG-004 | 修复内存回收机制 | 黄雨馨 | 2025-03-08 | 王恩宇
 BUG-005 | 优化数据导出分页处理 | 黄雨馨 | 2025-03-05 | 王恩宇
 
-</body></html><!--EndFragment-->
+<!--EndFragment-->
 
 
 <hr>
