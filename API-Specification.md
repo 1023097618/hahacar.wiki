@@ -71,6 +71,56 @@ TC-020 | 同时处理预警与数据导出 | 两项均完成 | 多任务处理
 
 </body></html><!--EndFragment-->
 
+<!--StartFragment--><h2 data-start="1965" data-end="1978">2️⃣ 测试报告</h2>
+<h3 data-start="1980" data-end="1996">2.1 测试执行情况</h3>
+<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+用例编号 | 是否执行 | 执行结果 | 备注
+-- | -- | -- | --
+TC-001 | ✔ | 通过 | 无异常
+TC-002 | ✔ | 失败 | 未校验RTSP格式
+TC-003 | ✔ | 通过 | 预警延迟<2秒
+TC-004 | ✔ | 通过 | 符合安全策略
+TC-005 | ✔ | 部分通过 | 响应7秒，超预期
+TC-006 | ✔ | 通过 | 导出时间28秒
+TC-007 | ✔ | 失败 | 雾天识别率82%
+TC-008 | ✔ | 通过 | 权限控制正常
+TC-009 | ✔ | 通过 | 内存泄漏32MB
+TC-011 | ✔ | 通过 | 最大耗时8秒
+TC-012 | ✔ | 通过 | 提示信息准确
+TC-013 | ✔ | 失败 | 未锁定账号
+TC-014 | ✔ | 通过 | 生成0KB文件
+TC-015 | ✔ | 部分通过 | 准确率83%
+TC-016 | ✔ | 失败 | 平均响应9秒
+TC-017 | ✔ | 通过 | 内存增长72MB
+TC-018 | ✔ | 通过 | 截断保存
+TC-019 | ✔ | 失败 | 时区转换不正确
+TC-020 | ✔ | 通过 | 多任务成功完成
+
+</div></div><!--EndFragment-->
+
+<!--StartFragment--><h3 data-start="2703" data-end="2717">2.2 缺陷报告</h3>
+<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+缺陷ID | 关联用例 | 实际结果 | 严重程度
+-- | -- | -- | --
+BUG-001 | TC-002 | 未校验RTSP地址合法性 | 高
+BUG-002 | TC-005 | 高并发下处理超时 | 中
+BUG-003 | TC-007 | 雾天识别率不足 | 高
+BUG-004 | TC-009 | 内存缓慢增长 | 低
+BUG-005 | TC-006 | 偶现数据截断 | 中
+
+</div></div><!--EndFragment-->
+
+<!--StartFragment--><h3 data-start="3238" data-end="3254">2.3 缺陷修复情况</h3>
+<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+缺陷ID | 修复描述 | 修复人 | 修复时间 | 确认人
+-- | -- | -- | -- | --
+BUG-001 | 增加RTSP格式正则校验 | 黄雨馨 | 2025-03-05 | 王恩宇
+BUG-002 | 优化预警处理队列机制 | 黄雨馨 | 2025-03-06 | 王恩宇
+BUG-003 | 更新雾天图像增强算法 | 黄雨馨 | 2025-03-07 | 王恩宇
+BUG-004 | 修复内存回收机制 | 黄雨馨 | 2025-03-08 | 王恩宇
+BUG-005 | 优化数据导出分页处理 | 黄雨馨 | 2025-03-05 | 王恩宇
+
+</div></div><!--EndFragment-->
 
 <hr>
 <h3>2.4 总结</h3>
