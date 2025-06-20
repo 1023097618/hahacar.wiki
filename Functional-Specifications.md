@@ -40,11 +40,18 @@
 </ul>
 <h2 data-start="839" data-end="856">3. 用户角色与用户故事</h2>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-| 用户角色         | 职责                   | 主要关注点               | 用户故事摘要                                           |
-| ---------------- | ---------------------- | ------------------------ | ------------------------------------------------------ |
-| 交通枢纽管理人员 | 制定管理决策、统筹秩序 | 数据分析能力、监控可视化 | 期望系统可精准识别、实时监控、留存数据并支持报表分析   |
-| 安保人员         | 排查隐患、实时监控     | 简洁界面、快速响应       | 希望系统可标注异常车辆、快速获取关键信息并保存检测结果 |
-| 系统管理员       | 权限管理、运维、升级   | 系统稳定性、安全性       | 希望轻松管理权限、实时监控性能、支持高效升级与数据恢复 |
+<html>
+<body>
+<!--StartFragment--><!DOCTYPE html><figure class="md-table-fig md-focus" cid="n172" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(245, 245, 245); font-family: &quot;Ink Free&quot;, FZSJ-SGLDXMHJW, &quot;Helvetica Neue&quot;, &quot;Noto Sans&quot;, -apple-system, Ubuntu, &quot;Microsoft YaHei&quot;, Helvetica, &quot;Nimbus Sans L&quot;, Arial, &quot;Liberation Sans&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Source Han Sans SC&quot;, &quot;Source Han Sans CN&quot;, &quot;Wenquanyi Micro Hei&quot;, &quot;WenQuanYi Zen Hei&quot;, &quot;ST Heiti&quot;, SimHei, &quot;WenQuanYi Zen Hei Sharp&quot;, &quot;Source Sans Pro&quot;, sans-serif; font-size: 17.6px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 600; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;">
+用户角色 | 职责 | 主要关注点 | 用户故事摘要
+-- | -- | -- | --
+交通枢纽管理人员 | 制定管理决策、统筹秩序 | 数据分析能力、监控可视化 | 期望系统可精准识别、实时监控、留存数据并支持报表分析
+安保人员 | 排查隐患、实时监控 | 简洁界面、快速响应 | 希望系统可标注异常车辆、快速获取关键信息并保存检测结果
+系统管理员 | 权限管理、运维、升级 | 系统稳定性、安全性 | 希望轻松管理权限、实时监控性能、支持高效升级与数据恢复
+
+</figure><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
 
 <h2 data-start="1142" data-end="1154">4. 用例描述</h2>
